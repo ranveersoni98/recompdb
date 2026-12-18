@@ -1,0 +1,48 @@
+{
+  "game": {
+    "name": "Tokyo Xtreme Racer Drift",
+    "original_platforms": [
+      {
+        "id": "playstation-2",
+        "name": "PlayStation 2",
+        "releases": []
+      }
+    ]
+  },
+  "port": {
+    "name": "Tokyo Xtreme Racer Drift Recomp",
+    "description": "Game-specific launcher and patches for ps2-native-recomp. The runner is built locally from the player's own disc image.",
+    "repository_url": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift",
+    "project_url": null,
+    "download_url": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift/releases/latest",
+    "target_platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ],
+    "supported_game_releases": [],
+    "ai_ported": true,
+    "status": "active",
+    "requirements": [
+      "Compatible PlayStation 2 disc image"
+    ],
+    "installation_notes": "Use the portable EXE or Easy Setup ZIP on Windows. Follow the project README for Linux x64 and Apple Silicon macOS.",
+    "license": "MIT",
+    "maintainers": [
+      "PipeKnight"
+    ],
+    "last_verified": null,
+    "notes": "Third-party components retain their own licenses. The runner uses runtime translation and emulated PS2 hardware subsystems."
+  },
+  "compatibility": {
+    "status": "partial",
+    "tested_environments": [
+      {
+        "os": "windows",
+        "version": "11",
+        "architecture": "x86_64"
+      }
+    ],
+    "notes": "Gameplay tested on Windows. Linux and macOS package availability does not establish full gameplay compatibility."
+  }
+}
